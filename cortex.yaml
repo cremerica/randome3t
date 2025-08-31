@@ -1,0 +1,10 @@
+openapi: 3.0.1
+info:
+  title: randome3t
+  x-cortex-tag: randome3t
+  x-cortex-git:
+    github:
+      repository: cremerica/randome3t
+  x-cortex-custom-metadata:
+    cortex-template-version: 0.1
+    cortex-generated-timestamp: 2025-08-31T21:24:22.572130764

@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: randome3t-deployment
+  labels:
+    app: randome3t
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: randome3t
+  template:
+    metadata:
+      labels:
+        app: randome3t
+    spec:
+      containers:
+      - name: randome3t
+        image: nginx:1.21
+        ports:
+        - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: randome3t-service
+spec:
+  selector:
+    app: randome3t
+  ports:
+  - port: 80
+    targetPort: 80
+  type: LoadBalancer
